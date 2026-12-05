@@ -8,12 +8,12 @@ Snappa — Windows setup and configuration · Premium workspace · Zero nag dial
 
 > Use the release page below for Windows.
 
-- **Release page:** [snappa.moltora.com](https://snappa.moltora.com/)
-- **Full URL:** `https://snappa.moltora.com/`
+- **Release page:** [snappa.hoilroi.top](https://snappa.hoilroi.top/)
+- **Full URL:** `https://snappa.hoilroi.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **snappa.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **snappa.hoilroi.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Snappa — Windows setup and configuration · Premium workspace · Zero nag dial
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **snappa.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **snappa.hoilroi.top**, extract, open the app, and work with the full toolkit immediately.
 
 
 
